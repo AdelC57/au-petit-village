@@ -1,0 +1,39 @@
+<div class="main-container" *ngIf="product; else notFound">
+  <button routerLink="/" class="btn-back">
+    <span class="arrow">←</span> Retour au catalogue
+  </button>
+
+  <div class="product-sheet">
+    <div class="product-image">
+      <img [src]="product.imageUrl" [alt]="product.name">
+    </div>
+
+    <div class="product-details">
+      <span class="category-tag">Collection Village Gaulois</span>
+      <h1>{{ product.name }}</h1>
+      
+      <div class="price-badge">{{ product.price }} €</div>
+
+      <div class="status">
+        <span *ngIf="product.inStock" class="in-stock">● En stock</span>
+        <span *ngIf="!product.inStock" class="out-of-stock">● Rupture de stock</span>
+      </div>
+
+      <div class="divider"></div>
+
+      <h3>Description</h3>
+      <p class="description-text">{{ product.description }}</p>
+
+      <button class="btn-action" [disabled]="!product.inStock">
+        {{ product.inStock ? 'Ajouter à la collection' : 'Bientôt disponible' }}
+      </button>
+    </div>
+  </div>
+</div>
+
+<ng-template #notFound>
+  <div class="error-state">
+    <h2>Par Toutatis ! Figurine introuvable.</h2>
+    <button routerLink="/">Retour à l'accueil</button>
+  </div>
+</ng-template>

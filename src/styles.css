@@ -1,0 +1,39 @@
+/* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family: 'Bubbleboddy Neue';
+    src: url('/assets/fonts/bubbleboddyneue-regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('/assets/fonts/Comfortaa-Regular.ttf');
+}
+
+
+:root {
+  /* La palette officielle du devoir [cite: 39] */
+  --color-primaire: #DA001E;   /* Rouge Astérix */
+  --color-secondaire: #FDD90B; /* Jaune */
+  --color-accent: #F9D0A3;     /* Teinte chair/sable */
+  --color-dark: #151217;       /* Noir profond */
+  --color-text-light: #FFFFFF; /* Blanc pour le contraste */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Comfortaa', cursive; 
+  color: var(--color-dark);
+  background-color: #f4f4f4; 
+  padding-top: 80px; 
+}
+
+h1, h2, h3, .titre-font {
+  font-family: 'Bubbleboddy Neue', sans-serif;
+  color: var(--color-primaire);
+}
+

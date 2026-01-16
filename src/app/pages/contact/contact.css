@@ -1,0 +1,42 @@
+.contact-container {
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+}
+
+.contact-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 600px;
+}
+
+.contact-card h1 { font-family: 'Bubbleboddy Neue', sans-serif; color: var(--color-primaire); margin-bottom: 10px; }
+
+.form-group { margin-bottom: 20px; display: flex; flex-direction: column; }
+.form-group label { font-family: 'Comfortaa', sans-serif; font-weight: bold; margin-bottom: 8px; }
+
+.form-group input, .form-group textarea {
+  padding: 12px;
+  border: 2px solid var(--color-accent);
+  border-radius: 10px;
+  font-family: 'Comfortaa', sans-serif;
+}
+
+.btn-send {
+  background-color: var(--color-primaire);
+  color: white;
+  border: none;
+  padding: 15px;
+  width: 100%;
+  border-radius: 10px;
+  font-family: 'Bubbleboddy Neue', sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-send:hover { background-color: var(--color-dark); transform: translateY(-2px); }

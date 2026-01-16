@@ -1,0 +1,37 @@
+<section class="hero-banner">
+  <div class="hero-content">
+    <h1 class="titre-asterix">Au Petit Village</h1>
+    <p>Figurines artisanales peintes à la main : l'esprit Gaulois chez vous.</p>
+  </div>
+</section>
+
+<div class="controls-container">
+  <div class="search-box">
+    <input type="text" [(ngModel)]="searchText" placeholder="Chercher un Gaulois (ex: Astérix)...">
+  </div>
+  
+  <div class="filter-group">
+    <span>Trier par prix :</span>
+    <button (click)="sortOrder = 'asc'" [class.active]="sortOrder === 'asc'">Moins cher ↑</button>
+    <button (click)="sortOrder = 'desc'" [class.active]="sortOrder === 'desc'">Plus cher ↓</button>
+  </div>
+</div>
+
+<main class="container">
+  <div class="product-grid">
+    <div class="product-card" *ngFor="let product of productList | filterByName:searchText | sortByPrice:sortOrder">
+      <div class="image-wrapper">
+        <img [src]="product.imageUrl" [alt]="product.name">
+        <span class="badge-stock" *ngIf="!product.inStock">Rupture</span>
+      </div>
+      
+      <div class="product-info">
+        <h3>{{ product.name }}</h3>
+        <p class="price">{{ product.price }} €</p>
+        <button [routerLink]="['/product', product.id]" class="btn-detail">
+          Découvrir la fiche
+        </button>
+      </div>
+    </div>
+  </div>
+</main>

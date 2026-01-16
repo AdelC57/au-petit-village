@@ -1,0 +1,134 @@
+/* Bannière */
+.hero-banner {
+  background-color: var(--color-accent);
+  padding: 60px 20px;
+  text-align: center;
+  border-bottom: 5px solid var(--color-secondaire);
+  margin-bottom: 40px;
+}
+
+.titre-asterix {
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 0px white;
+}
+
+/* Barre de recherche et filtres */
+.controls-container {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.search-box input {
+  padding: 12px 20px;
+  width: 300px;
+  border: 2px solid #ddd;
+  border-radius: 25px;
+  font-family: 'Comfortaa', sans-serif;
+}
+
+.filter-group button {
+  padding: 8px 15px;
+  margin-left: 10px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.filter-group button.active {
+  background-color: var(--color-secondaire);
+  font-weight: bold;
+}
+
+/* Grille Responsive */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 0 20px 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cartes produits */
+.product-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.image-wrapper {
+  height: 250px;
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.image-wrapper img {
+  max-height: 80%;
+  max-width: 80%;
+  object-fit: contain;
+}
+
+.badge-stock {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--color-dark);
+  color: white;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  border-radius: 5px;
+}
+
+.product-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.product-info h3 {
+  font-family: 'Bubbleboddy Neue', sans-serif;
+  color: var(--color-dark);
+  margin-bottom: 10px;
+}
+
+.price {
+  color: var(--color-primaire);
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.btn-detail {
+  background-color: var(--color-primaire);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: 'Bubbleboddy Neue', sans-serif;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.btn-detail:hover {
+  background-color: var(--color-dark);
+}

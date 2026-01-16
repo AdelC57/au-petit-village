@@ -1,0 +1,20 @@
+@font-face {
+    font-family: 'Bubbleboddy Neue';
+    src: url('../assets/fonts/bubbleboddyneue-regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Comfortaa';
+    src: url('../assets/fonts/Comfortaa-Regular.ttf');
+}
+
+:root {
+    --color-primaire: #DA001E; /* Red */
+    --color-secondaire: #F9D0A3; /* Beige */
+    --button-price: #FDD90B; /* Yellow */
+    --color-text: #151217; /* Black */
+}
+
+h1, h2, h3 { font-family: 'Bubbleboddy Neue', sans-serif; }
+
+body { font-family: 'Comfortaa', sans-serif; }
